@@ -1,4 +1,4 @@
 # SITES
 Dedicado ao estudo e aprimoramento de sites HTML, CSS e JavaScript
 
-<a href="https://riqueone.github.io/SITES/PROJETO-PROFISSIONAL/TetesConhecimentos/rascunho.html">PROTIFÓLO-PROFISSIONAL</a>
+<a href="https://github.com/riqueone/SITES/tree/main/BIOAPRESENTACAO/TIPO%201/home.html">PROTIFÓLO-PROFISSIONAL</a>
