@@ -134,7 +134,10 @@ button.bt_contatos:active{
 }
 img.img_contatos{
     height: 30px;
-    width: 45px;
+    width: 40px;
+}
+img#img_mail{
+    width: 75px;
 }
 section#boxBar_Acao{
     height: auto;
