@@ -8,15 +8,21 @@ color:black;
 padding: 0px;
 margin: 0px;
 }
-html{
-    height: 98%;
-    width: 100%;
-}
-body{
+html, body{
     height: 100%;
     width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+body{
     display: flex;
     flex-direction: column;
+}
+header{
+    width:100%;
+    height: auto;
+    margin: 0px;
+    padding: 0px;
 }
 div#boxImg_Capa{
     height: 300px;
