@@ -12,7 +12,6 @@ html, body{
     height: 100%;
     width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
 }
 body{
     display: flex;
@@ -36,8 +35,8 @@ img#ft_perfil{
     height: var(--tamFtPerfil);
     width: var(--tamFtPerfil);
     border-radius: 75px;
-    margin-top: -78px;
-    transform: translateX(5px);
+    margin-top: -75px;
+    transform: translateX(125px);
     object-fit: cover;
     display: block;
     box-shadow: 0px 0px 5px 2px rgba(65, 65, 65, 0.501);
@@ -46,12 +45,13 @@ h1,h2,h3{
     font-family: "Electrolize", sans-serif;
 }
 h1#titulo{
-    margin-bottom:15px;
-    font-size:35px;
+    margin:15px 0px 15px 0px;
+    font-size:40px;
+    text-align: center;
 }
 div.itemInfo>p{
     font-family: "Electrolize", sans-serif;
-    font-size: 18px;
+    font-size: 14px;
 }
 section{
     margin-bottom:10px;
@@ -123,7 +123,7 @@ div.itemReper{
 div.dentoImg{
     transform: translate(15px,45px);
     margin-top: -30px;
-    width:450px; /* A* Esse tamanho deve ser o mesmo da imagem*/
+    width:350px; /* A* Esse tamanho deve ser o mesmo da imagem*/
 }
 h3.dentoImg,p.dentoImg{
     background-color: rgba(255, 255, 255, 0);
@@ -131,7 +131,7 @@ h3.dentoImg,p.dentoImg{
 }
 img.img_itemReper{
     height:252px;
-    width:450px; /* A* Esse tamanho deve ser o mesmo da imagem*/
+    width:350px; /* A* Esse tamanho deve ser o mesmo da imagem*/
     border-radius: 10px;
     background-size: cover;
     background-position: center;
