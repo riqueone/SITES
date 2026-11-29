@@ -68,7 +68,7 @@ h1#titulo{
     font-style: normal;
     width:200px;
     background-color: rgb(240, 240, 255,0.8);
-    border-radius: 10px;
+    border-radius: 5px;
     height: 25px;
     width: 150px;
     border: 1px solid black;
@@ -140,6 +140,9 @@ section#boxBar_Acao{
     align-items:center;
 }
 button.bt_acao{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     height: 80px;
     width: 80%;
     border-radius: 40px;
@@ -148,6 +151,14 @@ button.bt_acao{
     font-size: 22px;
     font-family: "Electrolize", sans-serif;
     background-color: rgba(255, 255, 255, 0.1);
+}
+img.img_btAcao{
+    margin:0px 0px 0px 25px;
+    height:25px;
+    width:25px;
+}
+p.texBt{
+    width: 72%;
 }
 button#bt_msg:hover, button#bt_serv:hover{
     border:1px solid rgb(255, 247, 0);
