@@ -9,7 +9,7 @@ color:black;
 padding: 0px;
 margin: 0px;
 }
-img{
+img{ /*bloqueio de seleção de imagem pelo usuário*/
     -webkit-user-select: none; /* Safari / iOS */
     user-select: none;
     -webkit-touch-callout: none; /* Bloqueia o menu de toque longo no iOS */
@@ -77,7 +77,7 @@ section#boxBar_Dados{
 div#totalInfo{
     height: auto;
     width: 95%;
-    background-color: rgb(245, 245, 255);
+    background-color: rgb(240, 240, 255);
     border-radius: 10px;
     box-shadow: 0px 0px 4px 1px rgb(0,0,0,0.4);
 }
@@ -110,18 +110,10 @@ button.bt_contatos{
     background-color: transparent;
     box-shadow: 0px 0px 3px 1px rgb(0, 0, 0,0.5);
 }
-button#bt_msg{
-    background-color: #cacffc;
-    border: 1px solid black;
-}
-button#bt_serv{
-    background-color: rgb(184, 250, 201);
-    border: 1px solid black;
-}
 button.bt_contatos:hover{
     border:1px solid rgb(255, 247, 0);
     box-shadow: 0px 0px 0px 0px rgba(249, 255, 88, 0.5);
-    background-color: rgba(255, 252, 160, 0.444);;
+    background-color: rgba(255, 252, 160, 0.4);;
 }
 img.img_contatos{
     height: 30px;
@@ -138,7 +130,17 @@ button.bt_acao{
     height: 80px;
     width: 80%;
     border-radius: 40px;
+    border: 1px solid black;
     margin:5px 0px 5px 0px;
+    font-size: 22px;
+    font-family: "Electrolize", sans-serif;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+button#bt_msg:hover, button#bt_serv:hover{
+    border:1px solid rgb(255, 247, 0);
+    box-shadow: 0px 0px 0px 0px rgba(249, 255, 88, 0.5);
+    background-color: rgba(255, 252, 160, 0.4);;
+
 }
 section#boxBar_Repertorio{
     height: auto;
