@@ -20,20 +20,24 @@ img{ /*bloqueio de seleção de imagem pelo usuário*/
 html, body{
     height: 100%;
     width: 100%;
-    max-width: 100%;
 }
 body{
     display: flex;
     flex-direction: column;
+    align-items: center;
     background: linear-gradient(to bottom, #3946AA 10%,#92ace4 65%, #edae5c);
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 header{
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items:center;
+}
+main{
+    max-width: 400px;
 }
 div#boxImg_Capa{
     height: 250px;
