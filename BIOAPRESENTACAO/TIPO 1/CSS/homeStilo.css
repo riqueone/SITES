@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 :root{ /*DEFINIÇÃO DE VARIÁVEIS GLOBAIS*/
     --tamFtPerfil:150px;
@@ -16,12 +17,6 @@ html, body{
 body{
     display: flex;
     flex-direction: column;
-}
-header{
-    width:100%;
-    height: auto;
-    margin: 0px;
-    padding: 0px;
 }
 div#boxImg_Capa{
     height: 300px;
@@ -50,8 +45,8 @@ h1#titulo{
     text-align: center;
 }
 div.itemInfo>p{
-    font-family: "Electrolize", sans-serif;
-    font-size: 14px;
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-size: 13px;
 }
 section{
     margin-bottom:10px;
@@ -69,12 +64,12 @@ div.itemInfo{
     display:flex;
     flex-direction: row;
     align-items:center;
-    margin:5px 0px 5px 0px;
+    margin:3px 0px 3px 0px;
 }
 img.infoIcon{
-    height: 35px;
-    width: 35px;
-    margin:0px 10px 0px 10px;
+    height: 20px;
+    width: 20px;
+    margin:0px 5px 0px 15px;
 }
 section#boxBar_Contatos{
     height: auto;
@@ -119,6 +114,7 @@ div.itemReper{
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 div.dentoImg{
     transform: translate(15px,45px);
