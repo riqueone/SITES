@@ -17,6 +17,10 @@ html, body{
 body{
     display: flex;
     flex-direction: column;
+    background: linear-gradient(to bottom, #92ace4 65%, #edae5c);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 header{
     display: flex;
@@ -84,13 +88,15 @@ section#boxBar_Contatos{
 button.bt_contatos{
     height: auto;
     width: auto;
-    margin: 10px 15px 10px 15px;
+    margin: 10px 5px 10px 5px;
+    padding: 5px;
+    border-radius: 20px;
+    border:1px dashed black;
     background-color: transparent;
-    border:0px;
 }
 img.img_contatos{
-    height: 32px;
-    width: 32px;
+    height: 30px;
+    width: 45px;
 }
 section#boxBar_Acao{
     height: auto;
@@ -135,6 +141,7 @@ img.img_itemReper{
     border-radius: 10px;
     background-size: cover;
     background-position: center;
+    border:2px solid black;
 }
 img#img_itemReper_1{
     background-image:
