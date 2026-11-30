@@ -10,13 +10,6 @@ color:black;
 padding: 0px;
 margin: 0px;
 }
-img{ /*bloqueio de seleção de imagem pelo usuário*/
-    -webkit-user-select: none; /* Safari / iOS */
-    user-select: none;
-    -webkit-touch-callout: none; /* Bloqueia o menu de toque longo no iOS */
-    -webkit-user-drag: none; /* Impede arrastar a imagem */
-    user-drag: none;
-}
 html, body{
     height: 100%;
     width: 100%;
@@ -38,6 +31,7 @@ header{
 }
 main{
     max-width: 400px;
+    width: 100%;
 }
 div#boxImg_Capa{
     height: 250px;
@@ -156,7 +150,7 @@ button.bt_acao{
     flex-direction: row;
     align-items: center;
     height: 50px;
-    width: 80%;
+    width: 95%;
     border-radius: 25px;
     border: 1px solid black;
     margin:5px 0px 5px 0px;
@@ -174,20 +168,55 @@ p.texBt{
 }
 div#rollServicos{
     display: none;
-    height:100px;
-    width:67%;
+    flex-direction: column;
+    align-items: center;
+    height:auto;
+    width:82%;
     margin-top:-5px;
     border-bottom:1px solid black;
     border-left:1px solid black;
     border-right:1px solid black;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
-    z-index: -1;
+}
+div.boxServ{
+    display: flex;
+    flex-direction: row;
+    height:150px;
+    width:95%;
+    margin: 5px 0px 5px 0px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(240, 240, 255,0.8);
+}
+img.imgServ{
+    height:100%; 
+    width:50%;
+}
+div.textServ{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:100%; 
+    width:50%;
+}
+div.textServ > h3{
+    text-align: center;
+    width:90%;
+}
+div.textServ > p{
+    text-align: justify;
+    width:90%;
 }
 button.bt_acao:hover{
     border:1px solid rgb(255, 247, 0);
     box-shadow: 0px 0px 0px 0px rgba(249, 255, 88, 0.5);
     background-color: rgba(255, 252, 160, 0.4);
+}
+button.bt_acao:hover ~ div#rollServicos{
+    border-bottom:1px solid rgb(255, 247, 0);
+    border-left:1px solid rgb(255, 247, 0);
+    border-right:1px solid rgb(255, 247, 0);
 }
 button.bt_acao:active{
     border:1px solid rgb(255, 0, 191);
