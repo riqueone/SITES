@@ -190,7 +190,7 @@ div.boxServ{
     background-color: rgb(240, 240, 255,0.8);
 }
 img.imgServ{
-    height:100%; 
+    height:70%; 
     width:50%;
 }
 div.textServ{
@@ -203,9 +203,12 @@ div.textServ{
 div.textServ > h3{
     text-align: center;
     width:90%;
+    color:#0f2c4d;
+    margin-bottom: 10px;
 }
 div.textServ > p{
-    text-align: justify;
+    text-align: start;
+    font-size: 14px;
     width:90%;
 }
 button.bt_acao:hover{
