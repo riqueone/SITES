@@ -154,7 +154,7 @@ button.bt_acao{
     display: flex;
     flex-direction: row;
     align-items: center;
-    height: 80px;
+    height: 50px;
     width: 80%;
     border-radius: 40px;
     border: 1px solid black;
