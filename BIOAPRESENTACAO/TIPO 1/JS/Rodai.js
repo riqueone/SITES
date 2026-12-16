@@ -2,7 +2,9 @@ const secao = document.getElementById("servicos");
 const p_ener = document.getElementById("pbt_Ene");
 const p_laud = document.getElementById("pbt_Lau");
 const p_auto = document.getElementById("pbt_Aut");
-const periodo = 2000;
+const titulo = document.getElementById("top_serv");
+const descri = document.getElementById("desc_serv");
+const periodo = 5000;
 var cont=1;
 
 setInterval(() => {
@@ -11,6 +13,8 @@ setInterval(() => {
     p_ener.style.borderBottom='3px solid var(--dourado)';
     p_laud.style.borderBottom='0px solid var(--dourado)';
     p_auto.style.borderBottom='0px solid var(--dourado)';
+    titulo.textContent="ENERGIA";
+    descri.textContent="Lorem ipsum, dolor sit amet consectetur adipisicing elit."
   cont++;
   } else {
     if (cont==2){
@@ -18,6 +22,8 @@ setInterval(() => {
       p_ener.style.borderBottom='0px solid var(--dourado)';
       p_laud.style.borderBottom='3px solid var(--dourado)';
       p_auto.style.borderBottom='0px solid var(--dourado)';
+      titulo.textContent="LAUDOS";
+      descri.textContent="Vitae sapiente id iste excepturi nemo doloremque laboriosam."
     cont++;
     } else {
       if (cont==3){
@@ -25,6 +31,8 @@ setInterval(() => {
         p_ener.style.borderBottom='0px solid var(--dourado)';
         p_laud.style.borderBottom='0px solid var(--dourado)';
         p_auto.style.borderBottom='3px solid var(--dourado)';
+        titulo.textContent="AUTOMAÇÃO";
+        descri.textContent="Deserunt commodi quaerat rem accusamus enim quisquam ipsa et eos."
       cont=1;
       }
     }
