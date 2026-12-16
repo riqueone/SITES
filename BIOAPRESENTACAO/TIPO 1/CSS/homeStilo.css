@@ -2,8 +2,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Science+Gothic:wght@100..900&display=swap');
 
+/*FONTE CHEIA*/
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 :root{ /*DEFINIÇÃO DE VARIÁVEIS GLOBAIS*/
-    --tamFtPerfil:150px;
+    --azul:#07162a;
+    --azulT:#144b8a40;
+    --dourado:#ffd166 ;
+    --verde:#10A081;
+    --branco: #f1f6ff;
 }
 *{ /*CONFIGURAÇÃO PARA TODAS AS TAGS*/
 color:black;
@@ -23,18 +30,38 @@ body{
     background: rgb(252, 139, 139);
 }
 h1{
-  font-family: "Encode Sans Expanded", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 36px;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45px;
+    color:var(--branco);
 }
 button>p{
-    font-family: "Electrolize", sans-serif;
-    font-size: 16px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    color:var(--branco);
+    text-shadow: 1px 1px 2px 2px black;
 }
 div#textRot>p{
-    font-family: "Encode Sans Expanded", sans-serif;
-    font-size: 14px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 22px;
+    margin-top: 20px;
+    max-width: 400px;
+    color:var(--branco);
+}
+div.icon{
+    width:25px;
+    height:25px;
+    margin-left: 10px;
+    background-image: url(../IMAGENS/raio.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
 }
 section{
     width:100%;
@@ -44,33 +71,41 @@ section{
 div.org{
     position: relative;
     width:95%;
+    max-width: 1100px;
     height:100%;
     background-color: transparente;
 }
 div#textRot{
     position: absolute;
-    top:25%;
+    top:20%;
     background-color: transparente;
 }
 button#bt_init{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
     position: absolute;
-    top:60%;
+    top:50%;
     height:50px;
-    width: 50%;
-    max-width: 350px;
-    border-bottom-right-radius:25px;
-    border-top-right-radius:25px;
-    border-bottom-left-radius:1px;
-    border-top-left-radius:1px;
-    background-color: rgba(255, 255, 255, 0.3);
+    width: 70%;
+    max-width: 250px;
+    border-radius: 25px;
+    background-color: var(--verde);
+    box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
 }
 button.bt_slid{
-    height:50px;
+    display: grid;
+    place-items: center;
+    height:40px;
     width: 30%;
-    max-width: 200px;
-    border-radius:5px;
+    max-width: 120px;
     margin: 0px 5px 0px 5px;
-    background-color: rgba(255, 255, 255, 0.3);
+    background-color: transparent;
+}
+button.bt_slid>p{
+    width: fit-content;
+    border-bottom: 3px solid var(--dourado);
 }
 div#rol_serv{
     display: flex;
@@ -84,5 +119,9 @@ section#servicos{
     display: grid;
     place-items: center;
     height:100svh;
-    background-color: rgb(178, 178, 252);
+    background-image: linear-gradient(to bottom, #00000050 50%, #000000dc 90%),
+    url(../IMAGENS/Fundo/solar-1gm.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
 }
