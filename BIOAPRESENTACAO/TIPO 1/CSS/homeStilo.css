@@ -50,7 +50,6 @@ div#textRot>p{
     font-style: normal;
     font-size: 22px;
     margin-top: 20px;
-    max-width: 400px;
     color:var(--branco);
 }
 div.icon{
@@ -78,6 +77,7 @@ div.org{
 div#textRot{
     position: absolute;
     top:20%;
+    max-width: 400px;
     background-color: transparente;
 }
 button#bt_init{
@@ -98,14 +98,15 @@ button.bt_slid{
     display: grid;
     place-items: center;
     height:40px;
-    width: 30%;
-    max-width: 120px;
-    margin: 0px 5px 0px 5px;
+    width: auto;
+    max-width: 160px;
+    margin: 0px 6px 0px 6px;
     background-color: transparent;
 }
 button.bt_slid>p{
     width: fit-content;
     border-bottom: 3px solid var(--dourado);
+    font-size: 24px;
 }
 div#rol_serv{
     display: flex;
@@ -114,13 +115,14 @@ div#rol_serv{
     bottom:2%;
     width: 100%;
     height: auto;
+    background-color: transparent;
 }
 section#servicos{
     display: grid;
     place-items: center;
     height:100svh;
     background-image: linear-gradient(to bottom, #00000050 50%, #000000dc 90%),
-    url(../IMAGENS/Fundo/solar-1gm.jpg);
+    url(../IMAGENS/Fundo/laudo-2g.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center center;
