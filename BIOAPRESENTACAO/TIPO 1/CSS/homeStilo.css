@@ -121,13 +121,27 @@ div#rol_serv{
     background-color: transparent;
 }
 section#servicos{
+    position: relative;
     display: grid;
     place-items: center;
     height:100svh;
-    background-image: linear-gradient(to bottom, #00000050 50%, #000000dc 90%),
-    url(../IMAGENS/Fundo/fundo-1.jpg);
+    background-color: transparent;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center center;
     transition: opacity 1.2s ease-in-out;
+}
+div.fundoImg{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+div#fundoEner{
+    background-color: #10A081;
+}
+div#fundoLaud{
+    background-color: #07162a;
+}
+div#fundoAuto{
+    background-color: #ffd166;
 }
