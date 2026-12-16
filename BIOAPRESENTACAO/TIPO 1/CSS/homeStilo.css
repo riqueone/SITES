@@ -100,13 +100,16 @@ button.bt_slid{
     height:40px;
     width: auto;
     max-width: 160px;
-    margin: 0px 6px 0px 6px;
+    margin: 0px 8px 0px 8px;
     background-color: transparent;
 }
 button.bt_slid>p{
     width: fit-content;
+    font-size: 22px;
+    transition: border-bottom 0.2s ease;
+}
+p#pbt_Ene{
     border-bottom: 3px solid var(--dourado);
-    font-size: 24px;
 }
 div#rol_serv{
     display: flex;
@@ -122,8 +125,9 @@ section#servicos{
     place-items: center;
     height:100svh;
     background-image: linear-gradient(to bottom, #00000050 50%, #000000dc 90%),
-    url(../IMAGENS/Fundo/laudo-2g.jpg);
+    url(../IMAGENS/Fundo/fundo-1.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center center;
+    transition: opacity 1.2s ease-in-out;
 }
